@@ -1,6 +1,4 @@
-import os
-
-readme_content = """# 🖐️ Virtual Hand-Gesture Painter
+🖐️ Virtual Hand-Gesture Painter
 
 A real-time computer vision project that allows you to draw, erase, and navigate a digital canvas using only your hand gestures via a webcam.
 
